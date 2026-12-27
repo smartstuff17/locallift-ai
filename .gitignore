@@ -1,0 +1,34 @@
+# JavaScript
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.pnpm-store/
+
+# Python
+.venv/
+**/.venv/
+backend/.packages/
+backend/__pycache__/
+backend/app/__pycache__/
+*.py[cod]
+
+# Local usage databases
+data/*.sqlite3
+**/data/*.sqlite3
+
+# Secrets and local settings
+.env
+.env.local
+.env.*
+!.env.example
+!**/.env.example
+
+# Local development notes
+DEVELOPMENT_STATUS.md
+
+# Editor and operating system files
+.vscode/*.log
+work/
+.DS_Store
+Thumbs.db
